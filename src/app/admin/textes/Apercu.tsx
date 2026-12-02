@@ -177,7 +177,9 @@ export function Apercu({
   /** Reconnaît les textes de la page et les rend éditables. Rejouable sans effet de bord. */
   const brancher = useCallback(
     (doc: Document) => {
-      if (!doc.body) return;
+      // Un document sans fenêtre : l'aperçu vient d'être fermé (changement de
+      // vue) alors qu'un minuteur courait encore. Il n'y a plus rien à brancher.
+      if (!doc.body || !doc.defaultView) return;
       if (!doc.getElementById(STYLE_ID)) {
         const style = doc.createElement("style");
         style.id = STYLE_ID;
@@ -331,6 +333,7 @@ export function Apercu({
     const observateur = new MutationObserver(() => {
       if (attente) clearTimeout(attente);
       attente = setTimeout(() => {
+        if (!doc.defaultView) return;
         if (fenetre.location.pathname !== chemin) {
           chemin = fenetre.location.pathname;
           navigationRef.current(chemin);
@@ -341,12 +344,14 @@ export function Apercu({
 
     let essais = 0;
     const demarrer = () => {
+      if (!doc.defaultView) return;
       if (!estReprise(doc) && essais++ < 50) {
         setTimeout(demarrer, 100);
         return;
       }
       // Un dernier souffle : la reprise se termine dans la tâche en cours.
       setTimeout(() => {
+        if (!doc.defaultView) return;
         observateur.observe(doc.body, { childList: true, subtree: true });
         navigationRef.current(chemin);
         brancher(doc);
