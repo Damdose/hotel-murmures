@@ -1,0 +1,18 @@
+/* 20. Barre « Commentaires » en bas de l'écran (commentaires.js) : outil Heyfuture, hors du design du site */
+.hf-barre{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:14px;padding:6px 6px 6px 16px;border-radius:999px;background:#1A1A1A;color:#F4F2EE;font:600 13.5px/1 system-ui,-apple-system,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.3);white-space:nowrap}
+.hf-barre__nom{display:inline-flex;align-items:center;gap:8px}
+.hf-barre__nom svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hf-barre__aide{font-weight:400;color:rgba(244,242,238,.6);display:none}
+.hf-barre.is-on .hf-barre__aide{display:inline}
+.hf-barre__inter{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 8px;border:0;border-radius:999px;background:rgba(244,242,238,.1);color:inherit;font:inherit;cursor:pointer}
+.hf-barre__piste{position:relative;width:34px;height:20px;border-radius:999px;background:rgba(244,242,238,.3);transition:background .2s}
+.hf-barre__piste span{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.hf-barre.is-on .hf-barre__piste{background:#3FA37B}
+.hf-barre.is-on .hf-barre__piste span{transform:translateX(14px)}
+.hf-barre__inter em{font-style:normal}
+.hf-barre__inter:focus-visible{outline:2px solid #3FA37B;outline-offset:2px}
+@media (max-width:860px){
+  .hf-barre{left:8px;right:8px;transform:none;justify-content:space-between;bottom:max(8px,env(safe-area-inset-bottom))}
+  .hf-barre.is-on .hf-barre__aide{display:none}
+}
+body.menu-open .hf-barre{display:none}

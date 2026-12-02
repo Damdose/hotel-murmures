@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { Jost } from "next/font/google";
 import localFont from "next/font/local";
@@ -79,6 +80,8 @@ export default function RootLayout({
       <body>
         {children}
         <ScrollReveal />
+        {/* La barre de l'aperçu (commentaires, textes, mise en ligne) : inerte sur le site public. docs/apercu.md */}
+        <Script src="/apercu.js?v=1" data-retours="8fb6143109eb8654484610ab" strategy="afterInteractive" />
       </body>
     </html>
   );
