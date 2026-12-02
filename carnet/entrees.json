@@ -1,0 +1,38 @@
+[
+ {
+  "id": "editeur-apercu",
+  "e": "✍️",
+  "court": "Écrire sur la page",
+  "date": "02/12/2026",
+  "titre": "L'hôtel modifie ses textes directement sur l'aperçu de la page, puis publie lui-même",
+  "demande": "il doit pouvoir modifie rne previxw stp · et que ça pushe t déploie de leur coté · comme on a l'haitibde de faire",
+  "clients": [
+   "Murmures Hôtel & Café"
+  ],
+  "onglets": [
+   "/admin/textes"
+  ],
+  "change": [
+   "L'éditeur s'ouvre sur « Sur la page » : la vraie page du site, où l'on clique un texte pour le réécrire sur place.",
+   "228 des 259 textes se modifient ainsi ; les autres (titre Google, liens, listes à allonger) restent dans « Tous les champs ».",
+   "Le menu s'ouvre comme sur le site pour corriger ses intitulés ; un texte modifié reste entouré d'un trait brun.",
+   "« Publier » ne change pas : un commit GitHub, puis le site se redéploie tout seul en une minute.",
+   "Reste avant la mise en ligne : reposer le jeton GitHub et le mot de passe de l'éditeur dans Vercel."
+  ],
+  "statut": "valider",
+  "commit": "d55fcdc",
+  "commits": [
+   "d55fcdc"
+  ],
+  "liens": [
+   [
+    "L'éditeur en local",
+    "http://localhost:3217/admin/textes"
+   ],
+   [
+    "La branche sur GitHub",
+    "https://github.com/Damdose/hotel-murmures/tree/editeur-apercu"
+   ]
+  ]
+ }
+]
