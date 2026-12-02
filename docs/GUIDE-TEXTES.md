@@ -20,10 +20,19 @@ actuellement ouvert : pas de mot de passe à saisir.
 
 ### Modifier un texte
 
-À gauche, la liste des pages. À droite, les textes de la page choisie, avec un
-intitulé au-dessus de chacun (« Titre », « Paragraphe 1 », « Question »…).
+À gauche, la liste des pages. À droite, la page choisie, de deux façons :
 
-- On écrit directement dans les champs.
+- **Sur la page** (à l’ouverture) : la vraie page du site s’affiche. On clique un
+  texte, on le réécrit sur place. Un texte modifié reste entouré d’un trait brun.
+  Le menu s’ouvre comme sur le site, pour corriger ses intitulés ; une question
+  de la FAQ se déplie en cliquant à côté de son texte.
+- **Tous les champs** : chaque texte dans un champ, avec son intitulé (« Titre »,
+  « Paragraphe 1 », « Question »…). C’est là que se trouvent les textes que la
+  page ne montre pas (titre Google, liens) et les listes que l’on peut allonger.
+
+Les deux vues écrivent dans le même brouillon : on passe de l’une à l’autre sans
+rien perdre.
+
 - Un champ modifié se signale par une bordure et une pastille **modifié**.
 - Le compteur en haut indique le nombre de modifications en attente.
 - **Tout annuler** revient à la version en ligne.
@@ -65,6 +74,16 @@ refuse et l’explique.
 ---
 
 ## Pour la personne qui administre le site
+
+### L’aperçu « Sur la page »
+
+`src/app/admin/textes/Apercu.tsx` charge la vraie page dans une iframe de même
+origine et y reconnaît les textes de `textes.json` **par leur valeur** : aucun
+composant du site n’est marqué, une page qui change de mise en page reste
+éditable. Deux textes identiques sont départagés par leur zone (pied de page,
+menu, corps de la page) puis par leur ordre ; dans le doute, le texte n’est pas
+éditable sur la page et reste dans « Tous les champs ». Au 02/12/2026, 228 des
+259 textes se modifient sur la page.
 
 ### Où vivent les textes
 

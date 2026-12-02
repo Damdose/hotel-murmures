@@ -7,6 +7,11 @@
 // site n'est nécessaire pour s'en servir : on lit un intitulé, on écrit dedans,
 // on publie.
 //
+// Deux vues sur le même brouillon : « Sur la page » montre la vraie page et l'on
+// y écrit directement (`Apercu.tsx`) ; « Tous les champs » liste chaque texte,
+// y compris ceux qu'aucune page n'affiche (titre Google) et les listes que l'on
+// peut allonger.
+//
 // Le brouillon vit dans le navigateur tant qu'il n'est pas publié : fermer
 // l'onglet par mégarde, ou perdre sa connexion au moment de publier, ne coûte
 // pas le travail de la matinée.
@@ -19,11 +24,30 @@ import {
   titre as titreDe,
 } from "@/contenu/plan";
 import { compterChangements } from "@/lib/admin/validation";
+import { Apercu } from "./Apercu";
 
 type Noeud = string | Noeud[] | { [cle: string]: Noeud };
 type Textes = Record<string, Noeud>;
 
 const BROUILLON = "murmures.textes.brouillon.v1";
+
+type Vue = "page" | "champs";
+const VUES: { cle: Vue; libelle: string }[] = [
+  { cle: "page", libelle: "Sur la page" },
+  { cle: "champs", libelle: "Tous les champs" },
+];
+
+/** Les rubriques affichées sur toutes les pages : elles n'ont pas d'adresse à elles. */
+const RUBRIQUES_COMMUNES = ["global", "navigation", "pied"];
+
+/** La rubrique « de page » servie à cette adresse (`/hotel` → `hotel`). */
+function clePourChemin(chemin: string): string | null {
+  const propre = chemin.replace(/\/+$/, "") || "/";
+  const page = PAGES.find(
+    (p) => p.url === propre && !RUBRIQUES_COMMUNES.includes(p.cle),
+  );
+  return page ? page.cle : null;
+}
 
 /* ── Lecture et écriture par chemin ─────────────────────────────────────── */
 
@@ -232,6 +256,8 @@ export function Editeur({
 }) {
   const [publies, setPublies] = useState<Textes | null>(null);
   const [brouillon, setBrouillon] = useState<Textes | null>(null);
+  const [affiches, setAffiches] = useState<Textes | null>(null);
+  const [vue, setVue] = useState<Vue>("page");
   const [pageActive, setPageActive] = useState(PAGES[0].cle);
   const [etat, setEtat] = useState<"chargement" | "pret" | "publication">("chargement");
   const [message, setMessage] = useState("");
@@ -252,6 +278,7 @@ export function Editeur({
           return;
         }
         setPublies(data.textes);
+        setAffiches(data.affiches ?? data.textes);
 
         const garde = localStorage.getItem(BROUILLON);
         let depart: Textes = data.textes;
@@ -314,6 +341,9 @@ export function Editeur({
       const data = await res.json();
       if (data.ok) {
         setPublies(brouillon);
+        // En local la page se recharge avec les nouveaux textes : ce sont eux
+        // que l'aperçu doit désormais reconnaître.
+        if (local) setAffiches(brouillon);
         localStorage.removeItem(BROUILLON);
         setMessage(data.message || "Publié.");
       } else {
@@ -332,6 +362,19 @@ export function Editeur({
     localStorage.removeItem(BROUILLON);
     setMessage("");
   }
+
+  // Un lien suivi dans l'aperçu : le sommaire suit, sauf si la rubrique choisie
+  // (menu, pied de page…) s'affiche déjà sur la page où l'on arrive.
+  const surNavigation = useCallback((chemin: string) => {
+    const propre = chemin.replace(/\/+$/, "") || "/";
+    setPageActive((actuelle) => {
+      const page = PAGES.find((p) => p.cle === actuelle);
+      if (page && (page.url === propre || RUBRIQUES_COMMUNES.includes(page.cle))) {
+        return actuelle;
+      }
+      return clePourChemin(propre) ?? actuelle;
+    });
+  }, []);
 
   async function seDeconnecter() {
     await fetch("/api/admin/session", { method: "DELETE" });
@@ -412,7 +455,11 @@ export function Editeur({
         </p>
       ) : null}
 
-      <div className="mx-auto flex w-full max-w-screen-xl flex-col gap-8 px-5 py-8 md:flex-row md:px-8">
+      <div
+        className={`mx-auto flex w-full flex-col gap-6 px-5 py-6 md:flex-row md:gap-8 md:px-8 ${
+          vue === "page" ? "" : "max-w-screen-xl md:py-8"
+        }`}
+      >
         {/* Sommaire */}
         <nav className="flex shrink-0 flex-row gap-1 overflow-x-auto md:w-64 md:flex-col md:overflow-visible">
           {PAGES.map((p) => {
@@ -445,29 +492,69 @@ export function Editeur({
         </nav>
 
         {/* Champs de la page choisie */}
-        <main className="flex min-w-0 flex-1 flex-col gap-6">
+        <main className={`flex min-w-0 flex-1 flex-col ${vue === "page" ? "gap-4" : "gap-6"}`}>
           <div>
-            <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
               <h2 className="font-serif text-2xl font-light">{page.libelle}</h2>
-              <a
-                href={page.url}
-                target="_blank"
-                rel="noopener"
-                className="text-xs uppercase tracking-wide text-pale-brown"
-              >
-                Voir la page ↗
-              </a>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+                <div
+                  role="group"
+                  aria-label="Façon de modifier"
+                  className="flex rounded-full border border-dark-chocolate/15 bg-white/60 p-1"
+                >
+                  {VUES.map((v) => (
+                    <button
+                      key={v.cle}
+                      type="button"
+                      aria-pressed={vue === v.cle}
+                      onClick={() => setVue(v.cle)}
+                      className={`min-h-11 cursor-pointer rounded-full border-none px-4 text-sm transition-colors md:min-h-9 ${
+                        vue === v.cle
+                          ? "bg-chocolate text-white"
+                          : "bg-transparent text-dark-chocolate/70 hover:text-dark-chocolate"
+                      }`}
+                    >
+                      {v.libelle}
+                    </button>
+                  ))}
+                </div>
+                <a
+                  href={page.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="text-xs uppercase tracking-wide text-chocolate underline-offset-4 hover:underline"
+                >
+                  Voir la page ↗
+                </a>
+              </div>
             </div>
-            <p className="mt-1 text-sm text-dark-chocolate/60">{page.resume}</p>
+            <p className="mt-2 text-sm text-dark-chocolate/70">
+              {vue === "page"
+                ? "Cliquez un texte de la page pour le réécrire."
+                : page.resume}
+            </p>
           </div>
 
-          <Champ
-            chemin={page.cle}
-            valeur={brouillon[page.cle]}
-            reference={publies[page.cle]}
-            modifier={modifier}
-            profondeur={-1}
-          />
+          {vue === "page" ? (
+            <Apercu
+              url={page.url}
+              cle={page.cle}
+              clePourChemin={clePourChemin}
+              affiches={affiches ?? publies}
+              publies={publies}
+              brouillon={brouillon}
+              modifier={modifier}
+              surNavigation={surNavigation}
+            />
+          ) : (
+            <Champ
+              chemin={page.cle}
+              valeur={brouillon[page.cle]}
+              reference={publies[page.cle]}
+              modifier={modifier}
+              profondeur={-1}
+            />
+          )}
 
           <p className="border-t border-dark-chocolate/10 pt-6 text-xs leading-relaxed text-dark-chocolate/50">
             {local
