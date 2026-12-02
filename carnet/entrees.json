@@ -17,12 +17,14 @@
    "228 des 259 textes se modifient ainsi ; les autres (titre Google, liens, listes à allonger) restent dans « Tous les champs ».",
    "Le menu s'ouvre comme sur le site pour corriger ses intitulés ; un texte modifié reste entouré d'un trait brun.",
    "« Publier » ne change pas : un commit GitHub, puis le site se redéploie tout seul en une minute.",
-   "Reste avant la mise en ligne : reposer le jeton GitHub et le mot de passe de l'éditeur dans Vercel."
+   "Reste avant la mise en ligne : reposer le jeton GitHub et le mot de passe de l'éditeur dans Vercel.",
+   "En ligne le 02/12 : publication vérifiée de bout en bout (Publier → commit GitHub 9cf4012 → déploiement Vercel → page à jour en 30 secondes), puis texte de test remis à l'identique."
   ],
-  "statut": "valider",
-  "commit": "d55fcdc",
+  "statut": "en_ligne",
+  "commit": "801733c",
   "commits": [
-   "d55fcdc"
+   "d55fcdc",
+   "801733c"
   ],
   "liens": [
    [
@@ -32,6 +34,10 @@
    [
     "La branche sur GitHub",
     "https://github.com/Damdose/hotel-murmures/tree/editeur-apercu"
+   ],
+   [
+    "L'éditeur en ligne",
+    "https://hotelmurmures.com/admin"
    ]
   ]
  }
