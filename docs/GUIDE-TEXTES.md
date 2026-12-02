@@ -11,12 +11,9 @@ le mot de passe, on corrige, on publie.
 
 ### Y accéder
 
-Ouvrir **/admin** (ex. `https://hotel-murmures.vercel.app/admin`). L’éditeur est
-actuellement ouvert : pas de mot de passe à saisir.
-
-> Il suffit donc de connaître l’adresse pour modifier le site. Elle n’apparaît
-> ni dans Google ni dans le menu, mais ne la diffusez pas au-delà de l’équipe.
-> Pour la protéger par mot de passe, voir plus bas.
+Ouvrir **https://hotelmurmures.com/admin** et saisir le mot de passe de
+l’équipe. La session dure douze heures. L’adresse n’apparaît ni dans Google ni
+dans le menu.
 
 ### Modifier un texte
 
@@ -102,7 +99,7 @@ et on revient en arrière comme sur n’importe quel changement de code.
 | Variable | Rôle |
 | --- | --- |
 | `GITHUB_TOKEN` | Jeton GitHub avec le droit **Contents: read & write** sur `Damdose/hotel-murmures`. Sans lui, la publication échoue et le dit. |
-| `ADMIN_OUVERT` | `1` = éditeur accessible **sans mot de passe**. C’est le réglage actuel. |
+| `ADMIN_OUVERT` | `1` = éditeur accessible **sans mot de passe**. Non posé : depuis le 02/12/2026 l’éditeur demande le mot de passe. |
 | `ADMIN_PASSWORD` | Le mot de passe de `/admin`. **Il l’emporte sur `ADMIN_OUVERT`** : le poser referme la porte, sans rien avoir à retirer. |
 | `ADMIN_SECRET` | Facultatif. Secret de signature des cookies : s’il est défini, changer le mot de passe ne déconnecte personne. |
 | `GITHUB_REPO` | Facultatif. Autre dépôt que `Damdose/hotel-murmures`. |
@@ -110,6 +107,19 @@ et on revient en arrière comme sur n’importe quel changement de code.
 
 Si ni `ADMIN_OUVERT` ni `ADMIN_PASSWORD` ne sont posés, l’éditeur reste **fermé**
 en ligne : une installation oubliée ne laisse pas la porte ouverte par accident.
+
+### État au 02/12/2026
+
+`ADMIN_PASSWORD`, `ADMIN_SECRET` et `GITHUB_TOKEN` sont posés en production.
+Le mot de passe est rangé dans `.env.local` du projet (non versionné). Le jeton
+est celui du compte GitHub de Damien (`gh auth token`), qui ouvre tous ses
+dépôts : à remplacer par un jeton limité à `Damdose/hotel-murmures`
+(Contents : lecture et écriture), puis `vercel env add GITHUB_TOKEN production
+--sensitive --force` et un redéploiement.
+
+Publication vérifiée de bout en bout le 02/12/2026 : « Publier » depuis
+`/admin` → commit `9cf4012` sur `main` → déploiement Vercel → page servie à jour
+en 30 secondes.
 
 ### Refermer l’éditeur
 
