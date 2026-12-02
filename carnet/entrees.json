@@ -40,5 +40,33 @@
     "https://hotelmurmures.com/admin"
    ]
   ]
+ },
+ {
+  "id": "apercu-modifiable",
+  "e": "✍️",
+  "court": "Vraie preview",
+  "date": "02/12/2026",
+  "titre": "Commenter et modifier les textes sur l'aperçu, puis mettre en ligne",
+  "demande": "si possible fair eune vraie prévieu poru les deux stp · pas un cms",
+  "clients": [
+   "Murmures Hôtel & Café"
+  ],
+  "onglets": [],
+  "change": [
+   "Aperçu à part : https://hotel-murmures-apercu.vercel.app ; hotelmurmures.com ne bouge pas avant « Mettre en ligne ».",
+   "Barre du bas : Commentaires, Textes, Enregistrer, Mettre en ligne ; rien ne s'affiche sur le site public.",
+   "Testé en ligne : aperçu à jour en 15 s, site à jour en 20 s après « Mettre en ligne », texte de test remis."
+  ],
+  "statut": "en_ligne",
+  "commit": "462a067",
+  "commits": [
+   "462a067"
+  ],
+  "liens": [
+   [
+    "L'aperçu",
+    "https://hotel-murmures-apercu.vercel.app"
+   ]
+  ]
  }
 ]
