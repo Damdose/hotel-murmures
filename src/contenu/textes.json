@@ -238,7 +238,7 @@
   },
   "cafe": {
     "hero": {
-      "surTitre": "✱ Un lieu à part",
+      "surTitre": "✱ Un lieu à part ✱",
       "titre": "Le Café Murmures"
     },
     "intro": {
@@ -345,7 +345,7 @@
       "titre": "Informations pratiques",
       "titreHoraires": "Horaires",
       "horaires1": "Lundi — Vendredi : 8h — 18h",
-      "horaires2": "Samedi — Dimanche : 9h — 19h",
+      "horaires2": "-",
       "titreAdresse": "Adresse",
       "adresseComplement": "À deux pas de Notre-Dame de Paris",
       "titreReservation": "Réservation",
@@ -420,7 +420,7 @@
       "questions": [
         {
           "question": "Quels sont les horaires d’arrivée et de départ ?",
-          "reponse": "L’arrivée est possible à partir de 15h et le départ avant 10h30. Pour une arrivée en soirée, prévenez-nous à l’avance afin que nous organisions votre accueil. Un départ tardif peut également être arrangé, sous réserve de disponibilité."
+          "reponse": "L’arrivée est possible à partir de 14h et le départ avant 10h00. Pour une arrivée en soirée, prévenez-nous à l’avance afin que nous organisions votre accueil. Un départ tardif peut également être arrangé, sous réserve de disponibilité."
         },
         {
           "question": "Les chambres sont-elles climatisées ?",
