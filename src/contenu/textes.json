@@ -238,7 +238,7 @@
   },
   "cafe": {
     "hero": {
-      "surTitre": "✱ Un lieu à part",
+      "surTitre": "✱ Un lieu à part ✱",
       "titre": "Le Café Murmures"
     },
     "intro": {
@@ -345,7 +345,7 @@
       "titre": "Informations pratiques",
       "titreHoraires": "Horaires",
       "horaires1": "Lundi — Vendredi : 8h — 18h",
-      "horaires2": "S",
+      "horaires2": "-",
       "titreAdresse": "Adresse",
       "adresseComplement": "À deux pas de Notre-Dame de Paris",
       "titreReservation": "Réservation",
