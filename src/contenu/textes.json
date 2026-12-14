@@ -62,7 +62,7 @@
         },
         {
           "titre": "Coffee Shop",
-          "description": "Un comptoir chaleureux où savourer nos créations, du matin au soir."
+          "description": "Un comptoir chaleureux où savourer nos gourmandises, tout au long de la journée."
         },
         {
           "titre": "Petit-déjeuner",
@@ -147,7 +147,7 @@
     },
     "emplacement": {
       "titre": "Face à Notre-Dame de Paris",
-      "paragraphe1": "Idéalement situé face à la majestueuse Cathédrale Notre-Dame de Paris, notre hôtel bénéficie d’un emplacement exceptionnel au cœur de l’Île de la Cité, berceau historique de la capitale. Depuis notre adresse, admirez l’un des monuments les plus emblématiques de Paris et plongez dans une atmosphère unique, entre patrimoine, culture et art de vivre à la française.",
+      "paragraphe1": "Idéalement situé face à la majestueuse cathédrale Notre-Dame de Paris, notre hôtel bénéficie d’un emplacement exceptionnel au cœur du Paris historique, rive gauche, à quelques pas de l’Île de la Cité. Depuis notre adresse, admirez l’un des monuments les plus emblématiques de Paris et plongez dans une atmosphère unique, entre patrimoine, culture et art de vivre à la française.",
       "paragraphe2": "À quelques minutes à pied, découvrez les charmantes ruelles du Quartier Latin, l’élégance de Saint-Germain-des-Prés, les adresses incontournables du Marais ainsi que les quais de Seine. Un cadre privilégié pour explorer Paris à pied et vivre pleinement l’expérience de la Ville Lumière.",
       "titreAdresse": "Adresse",
       "titreContact": "Contact"
@@ -194,7 +194,7 @@
         {
           "titre": "Le Café",
           "description": "Un repaire caché sous la pierre, pour les amateurs de saveurs et de confidences.",
-          "badge": "Soon"
+          "badge": "À découvrir"
         }
       ]
     }
@@ -549,7 +549,7 @@
         },
         {
           "titre": "Coffee Shop",
-          "description": "Un comptoir feutré où café de spécialité et créations maison se dégustent du matin au soir."
+          "description": "Un comptoir chaleureux où boissons raffinées et gourmandises se savourent tout au long de la journée."
         },
         {
           "titre": "Petit-déjeuner parisien",
@@ -602,7 +602,7 @@
   },
   "acces": {
     "titre": "Nous trouver",
-    "chapeau": "Face à Notre-Dame de Paris, au cœur de l’Île de la Cité et du Quartier Latin. Poussez la porte du 3 rue du Haut Pavé, et le monde s’efface doucement.",
+    "chapeau": "Face à Notre-Dame de Paris, au cœur du Quartier Latin, à quelques pas de l’Île de la Cité. Poussez la porte du 3 rue du Haut Pavé : un lieu, mille murmures.",
     "titreAdresse": "Adresse",
     "titreContact": "Contact",
     "labelTelephone": "Téléphone :",
