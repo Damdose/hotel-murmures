@@ -246,7 +246,7 @@
       "titre": "S’attarder en douceur, à deux pas de Notre-Dame",
       "paragraphe1": "Au 3 rue du Haut Pavé, à deux pas de la cathédrale Notre-Dame de Paris et des quais de Seine, Murmures Café vous accueille au cœur du Quartier latin. Ce coffee shop parisien offre un cadre chaleureux et intimiste, mêlant pierre apparente, verrières et boiseries. Profitez de sa terrasse avec vue sur Notre-Dame ou de son intérieur climatisé pour une parenthèse de douceur au cœur de Paris.",
       "paragraphe2": "Du petit-déjeuner au goûter, laissez-vous séduire par nos cafés, cappuccinos, lattes, chocolats chauds et thés Dammann, accompagnés de viennoiseries, crêpes, gaufres et autres douceurs gourmandes. À l’heure du déjeuner, découvrez notre carte salée : sandwichs toastés, quiches, salades, soupes et risottos. Nos formules gourmandes vous accompagnent tout au long de la journée, sur place, en terrasse ou à emporter.",
-      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l'hôtel, Murmures Café est une adresse confidentielle du 5e arrondissement, idéale pour une pause entre deux visites, un déjeuner ou un moment de détente. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\nLooking for a cozy coffee shop near Notre-Dame Cathedral in Paris? Discover Murmures Café in the Latin Quarter for a French breakfast, coffee, pastries, crêpes, waffles or lunch. Enjoy our outdoor terrace with a view of Notre-Dame. Everyone is welcome, no reservation required."
+      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l'hôtel, Murmures Café est une adresse confidentielle du 5e arrondissement, idéale pour une pause entre deux visites, un déjeuner ou un moment de détente. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\n\nLooking for a cozy coffee shop near Notre-Dame Cathedral in Paris? Discover Murmures Café in the Latin Quarter for a French breakfast, coffee, pastries, crêpes, waffles or lunch. Enjoy our outdoor terrace with a view of Notre-Dame. Everyone is welcome, no reservation required."
     },
     "carte": {
       "surTitre": "Notre carte · Menu",
@@ -274,7 +274,7 @@
           ]
         },
         {
-          "titre": "Bonssons chaudes . Cafés, thés & chocolats chauds",
+          "titre": "Boissons chaudes · Cafés, thés & chocolats chauds",
           "items": [
             {
               "nom": "Espresso",
@@ -319,7 +319,7 @@
           ]
         },
         {
-          "titre": "Boissons froides . Boissons fraîches & Iced Coffee",
+          "titre": "Boissons froides · Boissons fraîches & Iced Coffee",
           "items": [
             {
               "nom": "Cold brew",
