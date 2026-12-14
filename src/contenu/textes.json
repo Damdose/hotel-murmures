@@ -238,22 +238,22 @@
   },
   "cafe": {
     "hero": {
-      "surTitre": "✱ Un lieu à part ✱",
-      "titre": "Le Café Murmures"
+      "surTitre": "✱ Au cœur du Quartier latin ✱",
+      "titre": "Murmures Café – Notre-Dame de Paris"
     },
     "intro": {
-      "surTitre": "Le Café",
-      "titre": "S’attarder en douceur",
-      "paragraphe1": "Au rez-de-chaussée de Murmures Hôtel & Café, le café vous accueille dans un cadre chaleureux mêlant pierre apparente, verrières et boiseries. Un lieu pensé pour ralentir, où chaque détail invite à la contemplation.",
-      "paragraphe2": "Ici, on prend le temps. À deux pas de Notre-Dame, le Café Murmures vous accueille du petit-déjeuner au goûter : boissons raffinées, viennoiseries dorées, gaufres et crêpes gourmandes, rolls et macarons. À l’heure du déjeuner, laissez-vous tenter par nos quiches, salades, soupes, risotto ou sandwichs toastés. Poussez la porte, la parenthèse commence.",
-      "paragraphe3": "Ouvert à tous — résidents comme visiteurs — le Café Murmures est une adresse confidentielle où l’on revient pour l’atmosphère autant que pour les saveurs."
+      "surTitre": "Café, Lunch & Gourmandises · Paris 5e",
+      "titre": "S’attarder en douceur, à deux pas de Notre-Dame",
+      "paragraphe1": "Au 3 rue du Haut Pavé, à deux pas de la cathédrale Notre-Dame de Paris et des quais de Seine, Murmures Café vous accueille au cœur du Quartier latin. Ce coffee shop parisien offre un cadre chaleureux et intimiste, mêlant pierre apparente, verrières et boiseries. Profitez de sa terrasse avec vue sur Notre-Dame ou de son intérieur climatisé pour une parenthèse de douceur au cœur de Paris.",
+      "paragraphe2": "Du petit-déjeuner au goûter, laissez-vous séduire par nos cafés, cappuccinos, lattes, chocolats chauds et thés Dammann, accompagnés de viennoiseries, crêpes, gaufres et autres douceurs gourmandes. À l’heure du déjeuner, découvrez notre carte salée : sandwichs toastés, quiches, salades, soupes et risottos. Nos formules gourmandes vous accompagnent tout au long de la journée, sur place, en terrasse ou à emporter.",
+      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l'hôtel, Murmures Café est une adresse confidentielle du 5e arrondissement, idéale pour une pause entre deux visites, un déjeuner ou un moment de détente. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\nLooking for a cozy coffee shop near Notre-Dame Cathedral in Paris? Discover Murmures Café in the Latin Quarter for a French breakfast, coffee, pastries, crêpes, waffles or lunch. Enjoy our outdoor terrace with a view of Notre-Dame. Everyone is welcome, no reservation required."
     },
     "carte": {
-      "surTitre": "Notre carte",
-      "titre": "À déguster sur place",
+      "surTitre": "Notre carte · Menu",
+      "titre": "Petit-déjeuner, café, déjeuner & gourmandises",
       "categories": [
         {
-          "titre": "Formules (toute la journée)",
+          "titre": "Formules gourmandes · Breakfast & Lunch",
           "items": [
             {
               "nom": "Petit-déjeuner : boisson chaude, jus d’orange, croissant, pain au chocolat, pain, beurre, confiture, miel, yaourt vanille",
@@ -274,7 +274,7 @@
           ]
         },
         {
-          "titre": "Boissons chaudes",
+          "titre": "Bonssons chaudes . Cafés, thés & chocolats chauds",
           "items": [
             {
               "nom": "Espresso",
@@ -319,7 +319,7 @@
           ]
         },
         {
-          "titre": "Boissons froides",
+          "titre": "Boissons froides . Boissons fraîches & Iced Coffee",
           "items": [
             {
               "nom": "Cold brew",
@@ -352,7 +352,7 @@
           ]
         },
         {
-          "titre": "Boissons soft",
+          "titre": "Jus, limonades & rafraîchissements",
           "items": [
             {
               "nom": "Vittel 50 cl",
@@ -389,7 +389,7 @@
           ]
         },
         {
-          "titre": "Snacking salé",
+          "titre": "Côté salé",
           "items": [
             {
               "nom": "Quiche au choix",
@@ -418,7 +418,7 @@
           ]
         },
         {
-          "titre": "Snacking sucré",
+          "titre": "Les plaisirs gourmands",
           "items": [
             {
               "nom": "Croissant pur beurre",
@@ -499,10 +499,10 @@
       "horaires2": "Dimanche : 10h — 18h · Samedi : fermé",
       "titreAdresse": "Adresse",
       "adresseComplement": "3 rue du Haut Pavé, 75005 Paris, à deux pas de Notre-Dame",
-      "titreReservation": "Réservation",
-      "reservation": "Sans réservation — dans la limite des places disponibles · 06 52 17 04 72",
-      "titreAcces": "Accès",
-      "acces": "Ouvert à tous, résidents comme visiteurs"
+      "titreReservation": "Sans réservation",
+      "reservation": "Nous vous accueillons avec plaisir. Une question ? 06 52 17 04 72",
+      "titreAcces": "Une adresse à partager",
+      "acces": "Que vous séjourniez à l’hôtel ou soyez simplement de passage, vous êtes ici chez vous."
     }
   },
   "services": {
