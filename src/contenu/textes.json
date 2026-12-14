@@ -245,7 +245,7 @@
       "surTitre": "Le Café",
       "titre": "S’attarder en douceur",
       "paragraphe1": "Au rez-de-chaussée de Murmures Hôtel & Café, le café vous accueille dans un cadre chaleureux mêlant pierre apparente, verrières et boiseries. Un lieu pensé pour ralentir, où chaque détail invite à la contemplation.",
-      "paragraphe2": "Du matin au soir, on y déguste cafés de spécialité, pâtisseries maison et une carte de petite restauration soignée. Le midi, des assiettes simples et gourmandes composées avec des produits frais et de saison.",
+      "paragraphe2": "Ici, on prend le temps. À deux pas de Notre-Dame, le Café Murmures vous accueille du petit-déjeuner au goûter : boissons raffinées, viennoiseries dorées, gaufres et crêpes gourmandes, rolls et macarons. À l’heure du déjeuner, laissez-vous tenter par nos quiches, salades, soupes, risotto ou sandwichs toastés. Poussez la porte, la parenthèse commence.",
       "paragraphe3": "Ouvert à tous — résidents comme visiteurs — le Café Murmures est une adresse confidentielle où l’on revient pour l’atmosphère autant que pour les saveurs."
     },
     "carte": {
@@ -253,89 +253,240 @@
       "titre": "À déguster sur place",
       "categories": [
         {
+          "titre": "Formules (toute la journée)",
+          "items": [
+            {
+              "nom": "Petit-déjeuner : boisson chaude, jus d’orange, croissant, pain au chocolat, pain, beurre, confiture, miel, yaourt vanille",
+              "prix": "14,90€"
+            },
+            {
+              "nom": "Midi : quiche ou salade, soft, dessert (cookie, macaron ou muffin)",
+              "prix": "13,90€"
+            },
+            {
+              "nom": "Crêpe au choix + boisson chaude",
+              "prix": "9,90€"
+            },
+            {
+              "nom": "Gaufre au choix + boisson chaude",
+              "prix": "9,90€"
+            }
+          ]
+        },
+        {
           "titre": "Boissons chaudes",
           "items": [
             {
               "nom": "Espresso",
-              "prix": "3,50€"
+              "prix": "2,50€"
             },
             {
-              "nom": "Café allongé",
-              "prix": "4€"
+              "nom": "Allongé",
+              "prix": "2,80€"
+            },
+            {
+              "nom": "Americano",
+              "prix": "2,80€"
             },
             {
               "nom": "Cappuccino",
-              "prix": "5€"
+              "prix": "4,60€"
             },
             {
-              "nom": "Latte",
-              "prix": "5,50€"
+              "nom": "Cappuccino gourmand",
+              "prix": "5,10€"
             },
             {
-              "nom": "Thé & infusions",
-              "prix": "5€"
+              "nom": "Latte macchiato",
+              "prix": "4,90€"
             },
             {
-              "nom": "Chocolat chaud maison",
-              "prix": "6€"
+              "nom": "Latte macchiato gourmand",
+              "prix": "5,30€"
+            },
+            {
+              "nom": "Chocolat chaud",
+              "prix": "5,30€"
+            },
+            {
+              "nom": "Thé & infusion Dammann",
+              "prix": "4,60€"
+            },
+            {
+              "nom": "Option lait d’avoine",
+              "prix": "+0,60€"
             }
           ]
         },
         {
-          "titre": "Pâtisseries & Gourmandises",
+          "titre": "Boissons froides",
           "items": [
             {
-              "nom": "Croissant pur beurre",
-              "prix": "3€"
-            },
-            {
-              "nom": "Pain au chocolat",
+              "nom": "Cold brew",
               "prix": "3,50€"
             },
             {
-              "nom": "Tartine avocat & œuf poché",
-              "prix": "12€"
+              "nom": "Cold americano",
+              "prix": "3,50€"
             },
             {
-              "nom": "Granola maison & yaourt",
-              "prix": "9€"
+              "nom": "Cold brew latte",
+              "prix": "5,10€"
             },
             {
-              "nom": "Cake du jour",
-              "prix": "5€"
+              "nom": "Cold brew latte gourmand",
+              "prix": "5,60€"
             },
             {
-              "nom": "Cookie aux éclats de chocolat",
-              "prix": "4€"
+              "nom": "Cold brew matcha latte",
+              "prix": "6,50€"
+            },
+            {
+              "nom": "Chai latte glacé",
+              "prix": "5,10€"
+            },
+            {
+              "nom": "Option lait d’avoine",
+              "prix": "+0,60€"
             }
           ]
         },
         {
-          "titre": "Déjeuner",
+          "titre": "Boissons soft",
           "items": [
             {
-              "nom": "Salade de saison",
-              "prix": "14€"
+              "nom": "Vittel 50 cl",
+              "prix": "3,20€"
             },
             {
-              "nom": "Tartine du marché",
-              "prix": "13€"
+              "nom": "San Pellegrino 50 cl",
+              "prix": "3,70€"
             },
             {
-              "nom": "Soupe du jour",
-              "prix": "9€"
+              "nom": "Coca / Coca Zéro 33 cl",
+              "prix": "3,50€"
             },
             {
-              "nom": "Croque-Monsieur truffe",
-              "prix": "15€"
+              "nom": "Sprite 33 cl",
+              "prix": "3,50€"
             },
             {
-              "nom": "Assiette de fromages affinés",
-              "prix": "16€"
+              "nom": "Fuze Tea pêche 33 cl",
+              "prix": "3,50€"
             },
             {
-              "nom": "Dessert du jour",
-              "prix": "8€"
+              "nom": "Jomo citronnade 35 cl",
+              "prix": "4,60€"
+            },
+            {
+              "nom": "Jomo thé blanc 35 cl",
+              "prix": "4,60€"
+            },
+            {
+              "nom": "Jomo maté passion 35 cl",
+              "prix": "4,60€"
+            }
+          ]
+        },
+        {
+          "titre": "Snacking salé",
+          "items": [
+            {
+              "nom": "Quiche au choix",
+              "prix": "8,90€"
+            },
+            {
+              "nom": "Salade au choix",
+              "prix": "8,90€"
+            },
+            {
+              "nom": "Soupe au choix",
+              "prix": "7,60€"
+            },
+            {
+              "nom": "Sandwich toasté mozza-pesto",
+              "prix": "7,50€"
+            },
+            {
+              "nom": "Pizza snack 3 fromages",
+              "prix": "8,90€"
+            },
+            {
+              "nom": "Risotto légumes verts",
+              "prix": "10,90€"
+            }
+          ]
+        },
+        {
+          "titre": "Snacking sucré",
+          "items": [
+            {
+              "nom": "Croissant pur beurre",
+              "prix": "2,40€"
+            },
+            {
+              "nom": "Pain au chocolat",
+              "prix": "3,10€"
+            },
+            {
+              "nom": "Roll cannelle",
+              "prix": "3,70€"
+            },
+            {
+              "nom": "Pain aux raisins",
+              "prix": "3,70€"
+            },
+            {
+              "nom": "Tresse aux noix de pécan",
+              "prix": "3,70€"
+            },
+            {
+              "nom": "5 chouquettes",
+              "prix": "2,50€"
+            },
+            {
+              "nom": "Muffin carrot cake",
+              "prix": "4,10€"
+            },
+            {
+              "nom": "Muffin choco-noisette",
+              "prix": "3,80€"
+            },
+            {
+              "nom": "Cookie matcha & chocolat blanc",
+              "prix": "3,90€"
+            },
+            {
+              "nom": "Grand macaron pistache ou chocolat",
+              "prix": "4,50€"
+            },
+            {
+              "nom": "Madeleine",
+              "prix": "2,30€"
+            },
+            {
+              "nom": "Yaourt vanille",
+              "prix": "1,90€"
+            },
+            {
+              "nom": "Crêpe sucre & chantilly",
+              "prix": "5,20€"
+            },
+            {
+              "nom": "Crêpe chocolat & chantilly",
+              "prix": "6,10€"
+            },
+            {
+              "nom": "Crêpe caramel & chantilly",
+              "prix": "6,10€"
+            },
+            {
+              "nom": "Gaufre chocolat & chantilly",
+              "prix": "6,90€"
+            },
+            {
+              "nom": "Gaufre pistache & chantilly",
+              "prix": "7,50€"
             }
           ]
         }
@@ -344,12 +495,12 @@
     "infos": {
       "titre": "Informations pratiques",
       "titreHoraires": "Horaires",
-      "horaires1": "Lundi — Vendredi : 8h — 18h",
-      "horaires2": "-",
+      "horaires1": "Lundi — Vendredi : 8h30 — 17h30",
+      "horaires2": "Dimanche : 10h — 18h · Samedi : fermé",
       "titreAdresse": "Adresse",
-      "adresseComplement": "À deux pas de Notre-Dame de Paris",
+      "adresseComplement": "3 rue du Haut Pavé, 75005 Paris, à deux pas de Notre-Dame",
       "titreReservation": "Réservation",
-      "reservation": "Sans réservation — dans la limite des places disponibles",
+      "reservation": "Sans réservation — dans la limite des places disponibles · 06 52 17 04 72",
       "titreAcces": "Accès",
       "acces": "Ouvert à tous, résidents comme visiteurs"
     }
