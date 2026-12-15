@@ -40,6 +40,7 @@
     "lienCgu": "Conditions générales d’utilisation",
     "lienMentions": "Mentions légales",
     "lienConfidentialite": "Politique de confidentialité",
+    "lienCgv": "Conditions de vente et d’annulation",
     "titreAdresse": "Adresse",
     "titreContact": "Contact",
     "ctaTitre": "Réservez votre séjour",
@@ -865,7 +866,7 @@
       {
         "titre": "Article 4 — Réservations",
         "lignes": [
-          "Les réservations effectuées via le Site sont soumises aux conditions générales de vente et aux politiques d'annulation de Murmures Hôtel & Café, consultables lors du processus de réservation. Le système de réservation est opéré par un prestataire tiers (Guesty) dont les conditions d'utilisation propres s'appliquent."
+          "Les réservations effectuées via le Site sont soumises aux conditions générales de vente et aux politiques d'annulation de Murmures Hôtel & Café, consultables sur la page « Conditions de vente et d’annulation » du Site et lors du processus de réservation. Le système de réservation est opéré par un prestataire tiers (Guesty) dont les conditions d'utilisation propres s'appliquent."
         ]
       },
       {
@@ -904,6 +905,106 @@
         "titre": "Article 10 — Droit applicable et juridiction",
         "lignes": [
           "Les présentes CGU sont régies par le droit français. En cas de litige relatif à l'interprétation ou l'exécution des présentes, les tribunaux de Paris seront seuls compétents."
+        ]
+      }
+    ]
+  },
+  "cgv": {
+    "referencement": {
+      "titre": "Conditions de vente et d’annulation | Murmures Hôtel & Café",
+      "description": "Conditions de réservation, de paiement, de modification et d’annulation des séjours à Murmures Hôtel & Café, à Paris."
+    },
+    "titre": "Conditions de vente et d’annulation",
+    "sections": [
+      {
+        "titre": "Article 1 — Objet",
+        "lignes": [
+          "Les présentes conditions générales de vente s’appliquent à toute réservation de chambre à Murmures Hôtel & Café, 3 rue du Haut Pavé, 75005 Paris, exploité par H. COLLECTION, SAS au capital de 10 000 €, RCS Paris 102 287 901.",
+          "Toute réservation implique l’acceptation sans réserve des présentes conditions, ainsi que des conditions particulières du tarif choisi, affichées au moment de la réservation."
+        ]
+      },
+      {
+        "titre": "Article 2 — Réservation",
+        "lignes": [
+          "La réservation peut se faire sur le Site, par téléphone, par e-mail ou via une plateforme de réservation partenaire.",
+          "Elle devient ferme dès l’envoi de la confirmation par l’hôtel. Le client doit être majeur et capable de contracter.",
+          "Les réservations effectuées sur une plateforme partenaire sont également soumises aux conditions de cette plateforme."
+        ]
+      },
+      {
+        "titre": "Article 3 — Prix",
+        "lignes": [
+          "Les prix sont indiqués en euros, toutes taxes comprises, par chambre et par nuit, petit-déjeuner non compris sauf mention contraire.",
+          "La taxe de séjour n’est pas incluse : elle se règle en plus, par personne et par nuit, au tarif fixé par la Ville de Paris.",
+          "Le prix applicable est celui confirmé au moment de la réservation."
+        ]
+      },
+      {
+        "titre": "Article 4 — Paiement et garantie",
+        "lignes": [
+          "Une carte bancaire valide est demandée pour garantir la réservation.",
+          "Selon le tarif choisi, un acompte ou le paiement total peut être prélevé à la réservation ; sinon, le séjour se règle sur place, au plus tard au départ.",
+          "L’hôtel peut demander une empreinte bancaire ou un dépôt de garantie à l’arrivée."
+        ]
+      },
+      {
+        "titre": "Article 5 — Modification et annulation",
+        "lignes": [
+          "Les conditions de modification et d’annulation dépendent du tarif choisi. Elles sont indiquées avant la validation de la réservation et rappelées dans l’e-mail de confirmation.",
+          "• Tarif flexible : annulation ou modification sans frais jusqu’à la date limite indiquée dans la confirmation. Passé ce délai, la première nuit est facturée.",
+          "• Tarif non remboursable : le montant du séjour est payé à la réservation et n’est remboursé ni en cas d’annulation ni en cas de modification.",
+          "Toute demande d’annulation ou de modification se fait par écrit, par e-mail. Seule la confirmation écrite de l’hôtel fait foi."
+        ]
+      },
+      {
+        "titre": "Article 6 — Non-présentation et départ anticipé",
+        "lignes": [
+          "Si le client ne se présente pas à la date prévue sans avoir annulé, la première nuit est facturée et la suite de la réservation peut être annulée.",
+          "Un départ anticipé ne donne lieu à aucun remboursement des nuits réservées, sauf accord de l’hôtel."
+        ]
+      },
+      {
+        "titre": "Article 7 — Arrivée et départ",
+        "lignes": [
+          "Les chambres sont disponibles à partir de 14 h le jour de l’arrivée et doivent être libérées avant 10 h le jour du départ.",
+          "Une arrivée tardive doit être signalée à l’avance. Un départ tardif peut être accordé selon les disponibilités et peut être facturé.",
+          "Une pièce d’identité en cours de validité est demandée à l’arrivée."
+        ]
+      },
+      {
+        "titre": "Article 8 — Séjour",
+        "lignes": [
+          "L’hôtel est entièrement non-fumeur. Les animaux de compagnie ne sont pas admis.",
+          "Le client s’engage à respecter le calme de l’établissement et à utiliser la chambre en bon père de famille. Toute dégradation peut être facturée.",
+          "L’hôtel n’est pas responsable des objets de valeur laissés dans les chambres, dans les limites prévues par le Code civil."
+        ]
+      },
+      {
+        "titre": "Article 9 — Force majeure",
+        "lignes": [
+          "Ni le client ni l’hôtel ne peuvent être tenus responsables d’un manquement dû à un cas de force majeure au sens de l’article 1218 du Code civil.",
+          "Si l’hôtel ne peut pas assurer le séjour, il propose un hébergement de catégorie équivalente ou rembourse les sommes versées."
+        ]
+      },
+      {
+        "titre": "Article 10 — Réclamations et médiation",
+        "lignes": [
+          "Toute réclamation doit être adressée par écrit à l’hôtel, de préférence par e-mail, dans un délai de 30 jours après le départ.",
+          "En l’absence de solution amiable dans un délai de 60 jours, le client peut recourir gratuitement au médiateur de la consommation dont relève l’hôtel, dont les coordonnées sont communiquées sur simple demande.",
+          "Le client peut aussi utiliser la plateforme européenne de règlement en ligne des litiges : ec.europa.eu/consumers/odr."
+        ]
+      },
+      {
+        "titre": "Article 11 — Données personnelles",
+        "lignes": [
+          "Les données recueillies lors de la réservation sont traitées par H. COLLECTION pour gérer le séjour, conformément à notre politique de confidentialité."
+        ]
+      },
+      {
+        "titre": "Article 12 — Droit applicable",
+        "lignes": [
+          "Les présentes conditions sont régies par le droit français. En cas de litige, et à défaut d’accord amiable, les tribunaux compétents sont ceux du ressort de Paris.",
+          "Dernière mise à jour : décembre 2026"
         ]
       }
     ]

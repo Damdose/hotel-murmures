@@ -91,6 +91,12 @@ export const PAGES: PagePlan[] = [
     url: "/conditions-generales-utilisation",
     resume: "Les conditions générales d’utilisation du site, article par article.",
   },
+  {
+    cle: "cgv",
+    libelle: "Conditions de vente et d’annulation",
+    url: "/conditions-de-vente",
+    resume: "Réservation, paiement, annulation, arrivée et départ. Une ligne qui commence par « • » s’affiche en retrait.",
+  },
 ];
 
 /**
@@ -115,6 +121,8 @@ export const LISTES_OUVERTES = [
   "confidentialite.sections.*.lignes",
   "cgu.sections",
   "cgu.sections.*.lignes",
+  "cgv.sections",
+  "cgv.sections.*.lignes",
 ];
 
 /** Vrai si la liste à ce chemin accepte des ajouts et des suppressions. */
@@ -159,6 +167,8 @@ export const TITRES: Record<string, string> = {
   "mentionsLegales.referencement": "Référencement (Google)",
   "confidentialite.referencement": "Référencement (Google)",
   "cgu.referencement": "Référencement (Google)",
+  "cgv.referencement": "Référencement (Google)",
+  "cgv.sections": "Articles",
   "mentionsLegales.sections": "Rubriques",
   "confidentialite.sections": "Rubriques",
   "cgu.sections": "Articles",
@@ -170,6 +180,8 @@ export const LIBELLES_PAR_CHEMIN: Record<string, string> = {
   "mentionsLegales.titre": "Titre de la page",
   "confidentialite.titre": "Titre de la page",
   "cgu.titre": "Titre de la page",
+  "cgv.titre": "Titre de la page",
+  "pied.lienCgv": "Lien « Conditions de vente »",
   "global.instagramUrl": "Lien Instagram",
   "global.commanderUrl": "Lien « Commander un service »",
   "global.adresseLigne1": "Adresse — 1re ligne",
