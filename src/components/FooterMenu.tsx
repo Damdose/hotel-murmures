@@ -16,6 +16,7 @@ const legalLinks = [
   { label: pied.lienCgu, href: "/conditions-generales-utilisation" },
   { label: pied.lienMentions, href: "/mentions-legales" },
   { label: pied.lienConfidentialite, href: "/politique-confidentialite" },
+  { label: pied.lienCgv, href: "/conditions-de-vente" },
 ];
 
 // Numérotation des entrées, comme les catégories de la carte du café.

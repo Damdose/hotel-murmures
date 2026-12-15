@@ -11,6 +11,7 @@ const routes = [
   "/mentions-legales",
   "/conditions-generales-utilisation",
   "/politique-confidentialite",
+  "/conditions-de-vente",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
