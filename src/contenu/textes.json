@@ -106,6 +106,10 @@
     }
   },
   "hotel": {
+    "referencement": {
+      "titre": "L'Hôtel | Murmures Hôtel & Café à Paris",
+      "description": "Murmures Hôtel & Café, hôtel de charme au cœur du Quartier latin, à deux pas de Notre-Dame de Paris : l'esprit du lieu, l'emplacement, les avis."
+    },
     "hero": {
       "surTitre": "Paris — Face à Notre-Dame",
       "titre": "Murmures Hôtel & Café",
@@ -200,6 +204,10 @@
     }
   },
   "chambres": {
+    "referencement": {
+      "titre": "Nos chambres | Murmures Hôtel & Café à Paris",
+      "description": "Les chambres de Murmures Hôtel & Café, face à Notre-Dame de Paris : trois catégories, du confort et du calme au cœur du 5e arrondissement."
+    },
     "hero": {
       "surTitre": "Cinq clés · Un hôtel particulier",
       "titre": "Nos Chambres"
@@ -237,23 +245,27 @@
     ]
   },
   "cafe": {
+    "referencement": {
+      "titre": "Le Café | Murmures Café, Notre-Dame de Paris",
+      "description": "Petit-déjeuner, déjeuner et pause gourmande à deux pas de Notre-Dame : Murmures Café, coffee shop du Quartier latin avec terrasse."
+    },
     "hero": {
-      "surTitre": "✱ Un lieu à part ✱",
-      "titre": "Le Café Murmures"
+      "surTitre": "✱ Au cœur du Quartier latin ✱",
+      "titre": "Murmures Café – Notre-Dame de Paris"
     },
     "intro": {
-      "surTitre": "Le Café",
-      "titre": "S’attarder en douceur",
-      "paragraphe1": "Au rez-de-chaussée de Murmures Hôtel & Café, le café vous accueille dans un cadre chaleureux mêlant pierre apparente, verrières et boiseries. Un lieu pensé pour ralentir, où chaque détail invite à la contemplation.",
-      "paragraphe2": "Ici, on prend le temps. À deux pas de Notre-Dame, le Café Murmures vous accueille du petit-déjeuner au goûter : boissons raffinées, viennoiseries dorées, gaufres et crêpes gourmandes, rolls et macarons. À l’heure du déjeuner, laissez-vous tenter par nos quiches, salades, soupes, risotto ou sandwichs toastés. Poussez la porte, la parenthèse commence.",
-      "paragraphe3": "Ouvert à tous — résidents comme visiteurs — le Café Murmures est une adresse confidentielle où l’on revient pour l’atmosphère autant que pour les saveurs."
+      "surTitre": "Café, Lunch & Gourmandises · Paris 5e",
+      "titre": "Petit-déjeuner, déjeuner et pause gourmande à deux pas de Notre-Dame",
+      "paragraphe1": "Au 3 rue du Haut Pavé, à deux pas de la cathédrale Notre-Dame de Paris et des quais de Seine, Murmures Café vous accueille au cœur du Quartier latin. Ce coffee shop parisien offre un cadre chaleureux et intimiste, mêlant pierre apparente, verrières et boiseries. Profitez de sa terrasse avec vue sur Notre-Dame ou de son intérieur climatisé pour une parenthèse de douceur au cœur de Paris.",
+      "paragraphe2": "Du petit-déjeuner au goûter, laissez-vous séduire par nos cafés, cappuccinos, lattes, chocolats chauds et thés Dammann, accompagnés de viennoiseries, crêpes, gaufres et autres douceurs gourmandes. À l’heure du déjeuner, découvrez notre carte salée : sandwichs toastés, quiches, salades, soupes et risottos. Nos formules gourmandes vous accompagnent tout au long de la journée, sur place, en terrasse ou à emporter.",
+      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l'hôtel, Murmures Café est une adresse confidentielle du 5e arrondissement, idéale pour une pause entre deux visites, un déjeuner ou un moment de détente. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\n\nLooking for a cozy coffee shop near Notre-Dame Cathedral in Paris? Discover Murmures Café in the Latin Quarter for a French breakfast, coffee, pastries, crêpes, waffles or lunch. Enjoy our outdoor terrace with a view of Notre-Dame. Everyone is welcome, no reservation required."
     },
     "carte": {
-      "surTitre": "Notre carte",
-      "titre": "À déguster sur place",
+      "surTitre": "Notre carte · Menu",
+      "titre": "Petit-déjeuner, café, déjeuner & gourmandises",
       "categories": [
         {
-          "titre": "Formules (toute la journée)",
+          "titre": "Formules gourmandes · Breakfast & Lunch",
           "items": [
             {
               "nom": "Petit-déjeuner : boisson chaude, jus d’orange, croissant, pain au chocolat, pain, beurre, confiture, miel, yaourt vanille",
@@ -274,7 +286,7 @@
           ]
         },
         {
-          "titre": "Boissons chaudes",
+          "titre": "Boissons chaudes · Cafés, thés & chocolats chauds",
           "items": [
             {
               "nom": "Espresso",
@@ -319,7 +331,7 @@
           ]
         },
         {
-          "titre": "Boissons froides",
+          "titre": "Boissons froides · Boissons fraîches & Iced Coffee",
           "items": [
             {
               "nom": "Cold brew",
@@ -352,7 +364,7 @@
           ]
         },
         {
-          "titre": "Boissons soft",
+          "titre": "Jus, limonades & rafraîchissements",
           "items": [
             {
               "nom": "Vittel 50 cl",
@@ -389,7 +401,7 @@
           ]
         },
         {
-          "titre": "Snacking salé",
+          "titre": "Côté salé",
           "items": [
             {
               "nom": "Quiche au choix",
@@ -418,7 +430,7 @@
           ]
         },
         {
-          "titre": "Snacking sucré",
+          "titre": "Les plaisirs gourmands",
           "items": [
             {
               "nom": "Croissant pur beurre",
@@ -499,13 +511,17 @@
       "horaires2": "Dimanche : 10h — 18h · Samedi : fermé",
       "titreAdresse": "Adresse",
       "adresseComplement": "3 rue du Haut Pavé, 75005 Paris, à deux pas de Notre-Dame",
-      "titreReservation": "Réservation",
-      "reservation": "Sans réservation — dans la limite des places disponibles · 06 52 17 04 72",
-      "titreAcces": "Accès",
-      "acces": "Ouvert à tous, résidents comme visiteurs"
+      "titreReservation": "Sans réservation",
+      "reservation": "Nous vous accueillons avec plaisir. Une question ? 06 52 17 04 72",
+      "titreAcces": "Venir chez Murmures Café",
+      "acces": "Notre café est ouvert à tous, sans réservation. Retrouvez-nous au 3 rue du Haut-Pavé, Paris 5e, à deux pas de Notre-Dame."
     }
   },
   "services": {
+    "referencement": {
+      "titre": "Services | Murmures Hôtel & Café à Paris",
+      "description": "Conciergerie, coffee shop, petit-déjeuner, literie : les services de Murmures Hôtel & Café et les réponses à vos questions."
+    },
     "hero": {
       "surTitre": "Services",
       "titre": "Un service à votre mesure"
@@ -642,5 +658,254 @@
       "titre": "Accès | Murmures Hôtel & Café",
       "description": "Comment venir chez Murmures Hôtel & Café, 3 rue du Haut Pavé, 75005 Paris, face à Notre-Dame de Paris."
     }
+  },
+  "mentionsLegales": {
+    "referencement": {
+      "titre": "Mentions légales | Murmures Hôtel & Café",
+      "description": "Mentions légales de Murmures Hôtel & Café, à Paris."
+    },
+    "titre": "Mentions légales",
+    "sections": [
+      {
+        "titre": "Éditeur du site",
+        "lignes": [
+          "H. COLLECTION, société par actions simplifiée (Murmures Hôtel & Café)",
+          "Capital social : 10 000 €",
+          "Siège social : 8 rue Marbeau, 75016 Paris",
+          "RCS : Paris 102 287 901",
+          "TVA intracommunautaire : FR44 102287901",
+          "Directeur de la publication : DBS GESTION"
+        ]
+      },
+      {
+        "titre": "Contact",
+        "lignes": [
+          "Email : contact@hotelmurmures.com",
+          "Téléphone : +33 6 60 03 88 49",
+          "Adresse : 3 rue du Haut Pavé, 75005 Paris, France"
+        ]
+      },
+      {
+        "titre": "Hébergement du site",
+        "lignes": [
+          "Le site hotelmurmures.com est hébergé par :",
+          "Vercel Inc.",
+          "440 N Barranca Ave #4133, Covina, CA 91723, États-Unis",
+          "Site web : vercel.com"
+        ]
+      },
+      {
+        "titre": "Propriété intellectuelle",
+        "lignes": [
+          "L'ensemble du contenu de ce site (textes, images, photographies, logos, vidéos, éléments graphiques, etc.) est protégé par le droit d'auteur et demeure la propriété exclusive de Murmures Hôtel & Café, sauf mention contraire. Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation écrite préalable de Murmures Hôtel & Café."
+        ]
+      },
+      {
+        "titre": "Crédits photographiques",
+        "lignes": [
+          "Tous droits réservés."
+        ]
+      },
+      {
+        "titre": "Responsabilité",
+        "lignes": [
+          "Murmures Hôtel & Café s'efforce de fournir sur ce site des informations aussi précises que possible. Toutefois, il ne pourra être tenu responsable des omissions, des inexactitudes ou des carences dans la mise à jour, qu'elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations."
+        ]
+      },
+      {
+        "titre": "Cookies",
+        "lignes": [
+          "Le site peut utiliser des cookies pour améliorer l'expérience de navigation. En naviguant sur le site, vous acceptez l'utilisation de cookies conformément à notre politique de confidentialité."
+        ]
+      },
+      {
+        "titre": "Droit applicable",
+        "lignes": [
+          "Les présentes mentions légales sont régies par le droit français. En cas de litige, les tribunaux de Paris seront seuls compétents."
+        ]
+      }
+    ]
+  },
+  "confidentialite": {
+    "referencement": {
+      "titre": "Politique de confidentialité | Murmures Hôtel & Café",
+      "description": "Politique de confidentialité et protection des données personnelles de Murmures Hôtel & Café."
+    },
+    "titre": "Politique de confidentialité",
+    "sections": [
+      {
+        "titre": "Introduction",
+        "lignes": [
+          "Murmures Hôtel & Café accorde une importance capitale à la protection de vos données personnelles. La présente politique de confidentialité décrit les données que nous collectons, les raisons pour lesquelles nous les collectons et la manière dont nous les utilisons, conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés."
+        ]
+      },
+      {
+        "titre": "Responsable du traitement",
+        "lignes": [
+          "H. COLLECTION (Murmures Hôtel & Café)",
+          "3 rue du Haut Pavé, 75005 Paris, France",
+          "Téléphone : +33 6 60 03 88 49",
+          "Email : contact@hotelmurmures.com"
+        ]
+      },
+      {
+        "titre": "Données collectées",
+        "lignes": [
+          "Dans le cadre de votre utilisation du Site et de nos services, nous sommes susceptibles de collecter les données suivantes :",
+          "• Données d'identification : nom, prénom, adresse email, numéro de téléphone",
+          "• Données de réservation : dates de séjour, nombre de personnes, préférences de chambre",
+          "• Données de navigation : adresse IP, type de navigateur, pages visitées, durée de visite",
+          "• Données de paiement : traitées de manière sécurisée par notre prestataire de réservation (Guesty)"
+        ]
+      },
+      {
+        "titre": "Finalités du traitement",
+        "lignes": [
+          "Vos données personnelles sont collectées pour :",
+          "• La gestion de vos réservations et de votre séjour",
+          "• La communication relative à votre réservation (confirmations, rappels)",
+          "• L'amélioration de nos services et de votre expérience sur le Site",
+          "• Le respect de nos obligations légales et réglementaires",
+          "• L'envoi de communications commerciales, uniquement avec votre consentement préalable"
+        ]
+      },
+      {
+        "titre": "Base légale du traitement",
+        "lignes": [
+          "Les traitements de données reposent sur :",
+          "• L'exécution du contrat (réservation et séjour)",
+          "• Votre consentement (newsletters, cookies non essentiels)",
+          "• L'intérêt légitime de Murmures Hôtel & Café (amélioration des services, sécurité)",
+          "• Le respect d'obligations légales"
+        ]
+      },
+      {
+        "titre": "Durée de conservation",
+        "lignes": [
+          "Vos données personnelles sont conservées pendant une durée n'excédant pas celle nécessaire aux finalités pour lesquelles elles sont collectées :",
+          "• Données de réservation : 5 ans après le dernier séjour",
+          "• Données de navigation : 13 mois maximum",
+          "• Données de facturation : 10 ans (obligation légale comptable)"
+        ]
+      },
+      {
+        "titre": "Partage des données",
+        "lignes": [
+          "Vos données peuvent être partagées avec des tiers strictement nécessaires à la réalisation des finalités décrites ci-dessus :",
+          "• Prestataire de réservation en ligne (Guesty)",
+          "• Prestataires de paiement sécurisé",
+          "• Hébergeur du site (Vercel)",
+          "• Autorités compétentes en cas d'obligation légale",
+          "Vos données ne sont jamais vendues à des tiers à des fins commerciales."
+        ]
+      },
+      {
+        "titre": "Vos droits",
+        "lignes": [
+          "Conformément au RGPD, vous disposez des droits suivants sur vos données personnelles :",
+          "• Droit d'accès : obtenir une copie de vos données",
+          "• Droit de rectification : corriger des données inexactes",
+          "• Droit à l'effacement : demander la suppression de vos données",
+          "• Droit à la portabilité : recevoir vos données dans un format structuré",
+          "• Droit d'opposition : vous opposer au traitement de vos données",
+          "• Droit à la limitation : restreindre le traitement de vos données",
+          "Pour exercer ces droits, contactez-nous à contact@hotelmurmures.com. Vous disposez également du droit d'introduire une réclamation auprès de la CNIL (Commission Nationale de l'Informatique et des Libertés)."
+        ]
+      },
+      {
+        "titre": "Cookies",
+        "lignes": [
+          "Le Site utilise des cookies pour assurer son bon fonctionnement et améliorer votre expérience. Les cookies essentiels sont nécessaires au fonctionnement du Site. Les cookies analytiques nous aident à comprendre comment les visiteurs interagissent avec le Site.",
+          "Vous pouvez à tout moment modifier vos préférences en matière de cookies via les paramètres de votre navigateur."
+        ]
+      },
+      {
+        "titre": "Sécurité",
+        "lignes": [
+          "Murmures Hôtel & Café met en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données personnelles contre tout accès non autorisé, toute perte ou toute altération."
+        ]
+      },
+      {
+        "titre": "Mise à jour",
+        "lignes": [
+          "La présente politique de confidentialité peut être mise à jour à tout moment. La version en vigueur est celle publiée sur cette page.",
+          "Dernière mise à jour : décembre 2026"
+        ]
+      }
+    ]
+  },
+  "cgu": {
+    "referencement": {
+      "titre": "Conditions générales d'utilisation | Murmures Hôtel & Café",
+      "description": "Conditions générales d'utilisation du site de Murmures Hôtel & Café."
+    },
+    "titre": "Conditions générales d'utilisation",
+    "sections": [
+      {
+        "titre": "Article 1 — Objet",
+        "lignes": [
+          "Les présentes conditions générales d'utilisation (ci-après « CGU ») ont pour objet de définir les modalités et conditions d'utilisation du site internet hotelmurmures.com (ci-après « le Site »), édité par Murmures Hôtel & Café.",
+          "L'accès et l'utilisation du Site impliquent l'acceptation sans réserve des présentes CGU par l'utilisateur."
+        ]
+      },
+      {
+        "titre": "Article 2 — Accès au site",
+        "lignes": [
+          "Le Site est accessible gratuitement depuis tout lieu à tout utilisateur disposant d'un accès à Internet. Tous les frais nécessaires pour l'accès aux services (matériel informatique, connexion Internet, etc.) sont à la charge de l'utilisateur.",
+          "Murmures Hôtel & Café met en œuvre tous les moyens raisonnables à sa disposition pour assurer un accès de qualité au Site, mais n'est tenu à aucune obligation d'y parvenir. Murmures Hôtel & Café se réserve le droit de suspendre, modifier ou interrompre l'accès au Site sans préavis."
+        ]
+      },
+      {
+        "titre": "Article 3 — Propriété intellectuelle",
+        "lignes": [
+          "L'ensemble des éléments constituant le Site (textes, images, photographies, vidéos, logos, icônes, sons, logiciels, etc.) est protégé par les lois en vigueur sur la propriété intellectuelle et appartient à Murmures Hôtel & Café ou fait l'objet d'une autorisation d'utilisation.",
+          "Toute reproduction, représentation, modification, publication, transmission ou dénaturation, totale ou partielle, du Site ou de son contenu, par quelque procédé que ce soit, et sur quelque support que ce soit, est interdite sans l'autorisation écrite préalable de Murmures Hôtel & Café."
+        ]
+      },
+      {
+        "titre": "Article 4 — Réservations",
+        "lignes": [
+          "Les réservations effectuées via le Site sont soumises aux conditions générales de vente et aux politiques d'annulation de Murmures Hôtel & Café, consultables lors du processus de réservation. Le système de réservation est opéré par un prestataire tiers (Guesty) dont les conditions d'utilisation propres s'appliquent."
+        ]
+      },
+      {
+        "titre": "Article 5 — Responsabilité",
+        "lignes": [
+          "Murmures Hôtel & Café ne pourra être tenu responsable des dommages directs ou indirects causés au matériel de l'utilisateur lors de l'accès au Site.",
+          "Murmures Hôtel & Café décline toute responsabilité quant à l'utilisation qui pourrait être faite des informations et contenus présents sur le Site."
+        ]
+      },
+      {
+        "titre": "Article 6 — Liens hypertextes",
+        "lignes": [
+          "Le Site peut contenir des liens hypertextes vers d'autres sites internet. Murmures Hôtel & Café n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu ou aux éventuels traitements de données personnelles qu'ils effectuent."
+        ]
+      },
+      {
+        "titre": "Article 7 — Protection des données personnelles",
+        "lignes": [
+          "Les données personnelles collectées sur le Site font l'objet d'un traitement conformément à notre politique de confidentialité. Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez de droits sur vos données que vous pouvez exercer en contactant Murmures Hôtel & Café."
+        ]
+      },
+      {
+        "titre": "Article 8 — Cookies",
+        "lignes": [
+          "Le Site peut utiliser des cookies pour améliorer la navigation et personnaliser les contenus. L'utilisateur peut configurer son navigateur pour refuser les cookies, étant entendu que cela pourrait affecter certaines fonctionnalités du Site."
+        ]
+      },
+      {
+        "titre": "Article 9 — Modification des CGU",
+        "lignes": [
+          "Murmures Hôtel & Café se réserve le droit de modifier les présentes CGU à tout moment. Les CGU applicables sont celles en vigueur à la date de la dernière mise à jour affichée sur cette page.",
+          "Dernière mise à jour : mai 2025"
+        ]
+      },
+      {
+        "titre": "Article 10 — Droit applicable et juridiction",
+        "lignes": [
+          "Les présentes CGU sont régies par le droit français. En cas de litige relatif à l'interprétation ou l'exécution des présentes, les tribunaux de Paris seront seuls compétents."
+        ]
+      }
+    ]
   }
 }

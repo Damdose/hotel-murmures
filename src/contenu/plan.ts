@@ -73,6 +73,24 @@ export const PAGES: PagePlan[] = [
     url: "/acces",
     resume: "Comment venir : métro, voiture, aéroports.",
   },
+  {
+    cle: "mentionsLegales",
+    libelle: "Mentions légales",
+    url: "/mentions-legales",
+    resume: "Éditeur, hébergeur, crédits. Une ligne qui commence par « • » devient une puce.",
+  },
+  {
+    cle: "confidentialite",
+    libelle: "Politique de confidentialité",
+    url: "/politique-confidentialite",
+    resume: "Données collectées, droits, cookies. Une ligne qui commence par « • » devient une puce.",
+  },
+  {
+    cle: "cgu",
+    libelle: "Conditions d’utilisation",
+    url: "/conditions-generales-utilisation",
+    resume: "Les conditions générales d’utilisation du site, article par article.",
+  },
 ];
 
 /**
@@ -91,6 +109,12 @@ export const LISTES_OUVERTES = [
   "cafe.carte.categories.*.items",
   "acces.metro",
   "acces.aeroports",
+  "mentionsLegales.sections",
+  "mentionsLegales.sections.*.lignes",
+  "confidentialite.sections",
+  "confidentialite.sections.*.lignes",
+  "cgu.sections",
+  "cgu.sections.*.lignes",
 ];
 
 /** Vrai si la liste à ce chemin accepte des ajouts et des suppressions. */
@@ -128,11 +152,24 @@ export const TITRES: Record<string, string> = {
   "services.artDeRecevoir": "Bandeau « L’art de recevoir »",
   "services.faq": "Questions fréquentes",
   "acces.referencement": "Référencement (Google)",
+  "hotel.referencement": "Référencement (Google)",
+  "chambres.referencement": "Référencement (Google)",
+  "cafe.referencement": "Référencement (Google)",
+  "services.referencement": "Référencement (Google)",
+  "mentionsLegales.referencement": "Référencement (Google)",
+  "confidentialite.referencement": "Référencement (Google)",
+  "cgu.referencement": "Référencement (Google)",
+  "mentionsLegales.sections": "Rubriques",
+  "confidentialite.sections": "Rubriques",
+  "cgu.sections": "Articles",
 };
 
 /** Intitulés de champs. La clé exacte l'emporte sur le nom de champ seul. */
 export const LIBELLES_PAR_CHEMIN: Record<string, string> = {
   "global.marque": "Nom affiché dans le bandeau du haut",
+  "mentionsLegales.titre": "Titre de la page",
+  "confidentialite.titre": "Titre de la page",
+  "cgu.titre": "Titre de la page",
   "global.instagramUrl": "Lien Instagram",
   "global.commanderUrl": "Lien « Commander un service »",
   "global.adresseLigne1": "Adresse — 1re ligne",

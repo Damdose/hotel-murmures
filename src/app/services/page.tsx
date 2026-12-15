@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { ServicesHero } from "@/components/services/ServicesHero";
 import { ExperienceFeatures } from "@/components/services/ExperienceFeatures";
@@ -5,6 +6,11 @@ import { ServiceCardsGrid } from "@/components/services/ServiceCardsGrid";
 import { FaqSection } from "@/components/services/FaqSection";
 import { Footer } from "@/components/Footer";
 import { contenu } from "@/contenu";
+
+export const metadata: Metadata = {
+  title: contenu.services.referencement.titre,
+  description: contenu.services.referencement.description,
+};
 
 const { artDeRecevoir } = contenu.services;
 
