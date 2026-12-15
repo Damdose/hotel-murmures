@@ -166,3 +166,11 @@ refuse : une clé ajoutée, renommée ou supprimée, une valeur qui n’est plus
 texte, une liste fermée qui change de taille, un texte de plus de 5 000
 caractères. Un `textes.json` cassé ferait échouer le prochain build : c’est
 précisément ce que ce filtre empêche.
+
+## Pages légales et référencement (15/12/2026)
+
+- Mentions légales, confidentialité et conditions d'utilisation vivent dans `textes.json` (rubriques `mentionsLegales`,
+  `confidentialite`, `cgu`) et s'affichent par `src/components/PageLegale.tsx` : une ligne = un paragraphe, une ligne
+  qui commence par « • » s'affiche en retrait. On peut ajouter ou retirer lignes et rubriques depuis /admin, et réécrire
+  chaque ligne sur l'aperçu.
+- Chaque page a son bloc « Référencement (Google) » : titre et description lus par `metadata` dans `page.tsx`.
