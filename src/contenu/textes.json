@@ -62,8 +62,8 @@
           "description": "Une présence attentive au café en journée, joignable à tout moment pour veiller sur votre séjour."
         },
         {
-          "titre": "Coffee Shop",
-          "description": "Un comptoir chaleureux où savourer nos gourmandises, tout au long de la journée."
+          "titre": "Murmures Café-Restaurant",
+          "description": "Déjeunez en salle ou en terrasse avec vue sur Notre-Dame : quiches, sandwichs, salades et formules déjeuner. Petit-déjeuner et goûter également."
         },
         {
           "titre": "Petit-déjeuner",
@@ -247,23 +247,23 @@
   },
   "cafe": {
     "referencement": {
-      "titre": "Murmures Café – Coffee Shop Paris 5e avec vue sur Notre-Dame",
-      "description": "Murmures Café : petit-déjeuner, déjeuner et goûter avec vue sur Notre-Dame, en salle ou en terrasse. Cafés, boissons chaudes et fraîches, quiches, sandwichs, salades et gourmandises."
+      "titre": "Murmures Café-Restaurant | Déjeuner avec vue sur Notre-Dame",
+      "description": "Murmures Café-Restaurant à Paris 5e : déjeunez avec vue sur Notre-Dame. Quiches, sandwichs, salades, risottos et formule midi, en salle ou en terrasse."
     },
     "hero": {
       "surTitre": "✱ Au cœur du Quartier latin ✱",
-      "titre": "Murmures Café – Notre-Dame de Paris"
+      "titre": "Murmures Café-Restaurant – Notre-Dame de Paris"
     },
     "intro": {
-      "surTitre": "Café, Lunch & Gourmandises · Paris 5e",
-      "titre": "Petit-déjeuner, déjeuner et pause gourmande à deux pas de Notre-Dame",
-      "paragraphe1": "Au 3 rue du Haut Pavé, à deux pas de la cathédrale Notre-Dame de Paris et des quais de Seine, Murmures Café vous accueille au cœur du Quartier latin. Ce coffee shop parisien offre un cadre chaleureux et intimiste, mêlant pierre apparente, verrières et boiseries. Profitez de sa terrasse avec vue sur Notre-Dame ou de son intérieur climatisé pour une parenthèse de douceur au cœur de Paris.",
-      "paragraphe2": "Du petit-déjeuner au goûter, laissez-vous séduire par nos cafés, cappuccinos, lattes, chocolats chauds et thés Dammann, accompagnés de viennoiseries, crêpes, gaufres et autres douceurs gourmandes. À l’heure du déjeuner, découvrez notre carte salée : sandwichs toastés, quiches, salades, soupes et risottos. Nos formules gourmandes vous accompagnent tout au long de la journée, sur place, en terrasse ou à emporter.",
-      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l'hôtel, Murmures Café est une adresse confidentielle du 5e arrondissement, idéale pour une pause entre deux visites, un déjeuner ou un moment de détente. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\n\nLooking for a cozy coffee shop near Notre-Dame Cathedral in Paris? Discover Murmures Café in the Latin Quarter for a French breakfast, coffee, pastries, crêpes, waffles or lunch. Enjoy our outdoor terrace with a view of Notre-Dame. Everyone is welcome, no reservation required."
+      "surTitre": "Café-Restaurant · Déjeuner · Paris 5e",
+      "titre": "Déjeuner avec vue sur Notre-Dame, au cœur du Quartier latin",
+      "paragraphe1": "Au 3 rue du Haut-Pavé, à deux pas de la cathédrale Notre-Dame et des quais de Seine, Murmures Café-Restaurant vous accueille pour déjeuner dans un cadre chaleureux et intimiste, entre pierre apparente, verrières et boiseries. Installez-vous en salle climatisée ou en terrasse avec vue sur Notre-Dame de Paris.",
+      "paragraphe2": "À l’heure du déjeuner, découvrez notre carte de quiches, sandwichs toastés, salades, soupes et risottos. Notre formule midi à 13,90 € comprend une quiche ou une salade, une boisson sans alcool et un dessert au choix. Nous vous accueillons aussi pour le petit-déjeuner et le goûter : cafés, thés Dammann, chocolats chauds, viennoiseries, crêpes et gaufres. Sur place, en terrasse ou à emporter.",
+      "paragraphe3": "Ouvert à tous, sans réservation et indépendamment de votre séjour à l’hôtel, Murmures Café-Restaurant est une adresse du 5e arrondissement pour un déjeuner, un petit-déjeuner ou un goûter dans le Quartier latin. Terrasse, Wi-Fi gratuit et titres-restaurant acceptés.\n\nLooking for a restaurant near Notre-Dame Cathedral in Paris? Enjoy lunch at Murmures Café-Restaurant in the Latin Quarter: quiches, toasted sandwiches, salads, soups and risotto, with a set lunch menu. Dine indoors or on our terrace overlooking Notre-Dame. Breakfast, coffee and sweet treats are also available. Everyone is welcome; no reservation required."
     },
     "carte": {
       "surTitre": "Notre carte · Menu",
-      "titre": "Petit-déjeuner, café, déjeuner & gourmandises",
+      "titre": "Déjeuner, petit-déjeuner & gourmandises",
       "categories": [
         {
           "titre": "Formules gourmandes · Breakfast & Lunch",
@@ -402,7 +402,7 @@
           ]
         },
         {
-          "titre": "Côté salé",
+          "titre": "Déjeuner · Plats salés / Lunch",
           "items": [
             {
               "nom": "Quiche au choix",
@@ -514,14 +514,14 @@
       "adresseComplement": "3 rue du Haut Pavé, 75005 Paris, à deux pas de Notre-Dame",
       "titreReservation": "Sans réservation",
       "reservation": "Nous vous accueillons avec plaisir. Une question ? 06 52 17 04 72",
-      "titreAcces": "Venir chez Murmures Café",
-      "acces": "Notre café est ouvert à tous, sans réservation. Retrouvez-nous au 3 rue du Haut-Pavé, Paris 5e, à deux pas de Notre-Dame."
+      "titreAcces": "Venir chez Murmures Café-Restaurant",
+      "acces": "Murmures Café-Restaurant est ouvert à tous, sans réservation. Venez déjeuner en salle ou en terrasse au 3 rue du Haut-Pavé, Paris 5e, à deux pas de Notre-Dame."
     }
   },
   "services": {
     "referencement": {
       "titre": "Services | Murmures Hôtel & Café à Paris",
-      "description": "Conciergerie, coffee shop, petit-déjeuner, literie : les services de Murmures Hôtel & Café et les réponses à vos questions."
+      "description": "Conciergerie, café-restaurant, petit-déjeuner, literie : les services de Murmures Hôtel & Café et les réponses à vos questions."
     },
     "hero": {
       "surTitre": "Services",
@@ -552,7 +552,7 @@
           "texte": "Une adresse privilégiée,\nParis à vos pieds"
         },
         {
-          "texte": "Un coffee shop feutré,\nau rez-de-chaussée"
+          "texte": "Un café-restaurant feutré, au rez-de-chaussée"
         }
       ]
     },
@@ -565,8 +565,8 @@
           "description": "Une présence discrète, au café en journée et joignable à tout instant, pour répondre à vos envies avec attention."
         },
         {
-          "titre": "Coffee Shop",
-          "description": "Un comptoir chaleureux où boissons raffinées et gourmandises se savourent tout au long de la journée."
+          "titre": "Murmures Café-Restaurant",
+          "description": "Une adresse chaleureuse pour déjeuner en salle ou en terrasse avec vue sur Notre-Dame : quiches, sandwichs, salades et formules déjeuner, ainsi que petit-déjeuner et goûter."
         },
         {
           "titre": "Petit-déjeuner parisien",
@@ -600,7 +600,7 @@
         },
         {
           "question": "Le café est-il ouvert à tous ?",
-          "reponse": "Oui, notre coffee shop est ouvert à tous, résidents comme visiteurs. Un lieu confidentiel où l’on revient pour l’atmosphère autant que pour les saveurs."
+          "reponse": "Oui, Murmures Café-Restaurant est ouvert à tous, résidents comme visiteurs, sans réservation. Venez y déjeuner en salle ou en terrasse, prendre votre petit-déjeuner ou savourer un goûter."
         },
         {
           "question": "Proposez-vous un service de transfert ou de taxi ?",
