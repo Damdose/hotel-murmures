@@ -502,6 +502,35 @@
               "prix": "7,50€"
             }
           ]
+        },
+        {
+          "titre": "Pâtisseries · Pastries",
+          "items": [
+            {
+              "nom": "Tarte aux pommes",
+              "prix": "5,90€"
+            },
+            {
+              "nom": "Tarte Tatin",
+              "prix": "6,90€"
+            },
+            {
+              "nom": "Éclair façon Paris-Brest",
+              "prix": "7,50€"
+            },
+            {
+              "nom": "Tarte citron meringuée",
+              "prix": "6,90€"
+            },
+            {
+              "nom": "Tartelette framboise chocolat blanc",
+              "prix": "7,50€"
+            },
+            {
+              "nom": "Éclair craquelin noisette",
+              "prix": "7,50€"
+            }
+          ]
         }
       ]
     },
